@@ -12,6 +12,7 @@
 
  <h3 style="color: #ff6b6b; margin-top: 0 !important;">💻 Tech Stack</h3>
  <p>✅ <strong>Proficient:</strong> TypeScript, C++, PHP, Python</p>
+  <p>✅ <strong>Learning:</strong> Rust </p>
  <p>✅ <strong>Expertise:</strong> Scalable & reliable Fullstack Web & Desktop applications</p>
 
 <div align="center">
